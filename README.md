@@ -38,10 +38,4 @@ L'objectif : améliorer mes compétences en administration système et en cybers
 - 🔍 <a href="https://github.com/Yangtoinette/OSINT-Industries-Writeups" target="_blank">OSINT-Industries-Writeups</a> — write-ups méthodologiques, format Markdown
 - 🎯 <a href="https://github.com/Yangtoinette/TryHackMe-Writeups" target="_blank">TryHackMe-Writeups</a> — write-ups techniques, thème sombre custom
 
-### 📊 Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Yangtoinette&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
 ---
