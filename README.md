@@ -1,7 +1,3 @@
-<h1 align="center">👋 Salut, moi c'est Yangtoinette</h1>
-<h3 align="center">Je teste, j'apprends pour améliorer mes compétences. </h3>
-<h3 align="center">Je souhaite travailler dans la cybersécurité, et je fais tout pour y parvenir.</h3>
-
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=2EC4B6&center=true&vCenter=true&width=600&lines=Linux+%7C+Docker+%7C+PostgreSQL+%7C+nginx+%7C+WireGuard+%7C+Python+%7C+Bash+%7C+Flask" alt="Typing SVG" />
 </p>
@@ -12,6 +8,7 @@
 
 Je construis mon home lab pour apprendre en conditions réelles et documenter ce que j'en tire. 
 L'objectif : améliorer mes compétences en administration système et en cybersécurité.
+Je souhaite travailler dans la cybersécurité, et je mets tout en oeuvre pour y parvenir.
 
 - 🛡️ **Honeypot + SIEM** — pipeline de détection maison (capture, enrichissement, dashboard) pour observer et analyser du trafic malveillant réel
 - 🏠 **Homelab de production** — réseau segmenté via WireGuard, stockage LVM, services conteneurisés, DNS durci
