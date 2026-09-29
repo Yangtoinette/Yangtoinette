@@ -8,9 +8,8 @@
 
 Je construis mon home lab pour apprendre en conditions réelles et documenter ce que j'en tire. 
 L'objectif : améliorer mes compétences en administration système et en cybersécurité.
-Je souhaite travailler dans la cybersécurité, et je mets tout en oeuvre pour y parvenir.
+Je souhaite travailler dans la cybersécurité, et je mets tout en œuvre pour y parvenir.
 
-- 🛡️ **Honeypot + SIEM** — pipeline de détection maison (capture, enrichissement, dashboard) pour observer et analyser du trafic malveillant réel
 - 🏠 **Homelab de production** — réseau segmenté via WireGuard, stockage LVM, services conteneurisés, DNS durci
 - 📝 **Write-ups CTF / OSINT** — résolution de challenges de géolocalisation et d'investigation, avec une infra d'auto-publication (scripts bash + CI) pour garder mes repos à jour sans effort manuel
 
@@ -30,7 +29,6 @@ Je souhaite travailler dans la cybersécurité, et je mets tout en oeuvre pour y
 
 ### 📌 Quelques repos à explorer
 
-- 🐝 <a href="https://github.com/Yangtoinette/Security-lab" target="_blank">Security Lab</a> — honeypot SSH + pipeline d'enrichissement + dashboard de visualisation
 - 🕵️ <a href="https://github.com/Yangtoinette/OSINTOPIA-Writeups" target="_blank">OSINTOPIA-Writeups</a> — résolutions de challenges OSINT / géolocalisation
 - 🔍 <a href="https://github.com/Yangtoinette/OSINT-Industries-Writeups" target="_blank">OSINT-Industries-Writeups</a> — write-ups méthodologiques, format Markdown
 - 🎯 <a href="https://github.com/Yangtoinette/TryHackMe-Writeups" target="_blank">TryHackMe-Writeups</a> — write-ups techniques, thème sombre custom
